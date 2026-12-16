@@ -80,7 +80,8 @@ private void runEjemplo4() {
     for (char ch : c.toCharArray()) {
         if (ch == '(' || ch == '[' || ch == '{') s.push(ch);
         else if (ch == ')' || ch == ']' || ch == '}') {
-            if (!s.isEmpty() && ((s.peek() == '(' && ch == ')') || (s.peek() == '[' && ch == ']') || (s.peek() == '{' && ch == '}'))) s.pop();
+            if (!s.isEmpty() && ((s.peek() == '(' && ch == ')') || 
+            (s.peek() == '[' && ch == ']') || (s.peek() == '{' && ch == '}'))) s.pop();
             else { valido = false; break; }
         }
     }
