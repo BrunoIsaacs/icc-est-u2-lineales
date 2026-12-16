@@ -1,0 +1,7 @@
+bin/
+*.class
+out/
+target/
+*.log
+.DS_Store
+.vscode/
