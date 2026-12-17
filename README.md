@@ -1,7 +1,7 @@
-# Estructuras de Datos 
+# Estructuras de Datos
 
 **Autor:** Bruno Isaac Obelencio Merchán  
-**Materia:** Estructura de Datos 
+**Materia:** Estructura de Datos
 
 
 ## Estructura actual del proyecto
@@ -19,4 +19,12 @@ src/
     │   ├── StackDemo2.java
     │   └── StackDemo3.java
     └── exercises/
-        └── StacksEjercicios.java
+        ├── StacksEjercicios.java
+        ├── StackEjercicio1.java
+        ├── StackEjercicio2.java
+        ├── StackEjercicio4.java
+        ├── StackEjercicio5.java
+        ├── StackEjercicio6.java
+        ├── StackEjercicio8.java
+        └── StackEjercicio9.java
+```
